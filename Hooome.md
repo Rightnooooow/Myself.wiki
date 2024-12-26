@@ -1,2 +1,7 @@
-**Here I will show you my road to be a top programer.**
-**Lets go!**
+**Fasten your seatbelt**
+
+
+**Cause I'm about to chart my course to becoming a top-notch programmer. **
+
+
+**Let's embark on this thrilling journey together!**
